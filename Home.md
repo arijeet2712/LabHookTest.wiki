@@ -1,1 +1,1 @@
-Welcome to the LabHookTest wiki for Azure Function test
+LabHookTest wiki for Azure Function test 
